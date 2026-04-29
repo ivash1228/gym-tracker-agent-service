@@ -1,0 +1,49 @@
+{
+  "name": "gym-tracker-agent-service",
+  "version": "1.0.0",
+  "description": "QA Testing Agents - Autonomous test generation and execution orchestrated via Slack",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ivash1228/gym-tracker-agent-service.git"
+  },
+  "keywords": [
+    "qa",
+    "testing",
+    "agents",
+    "playwright",
+    "slack",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "@slack/bolt": "^3.16.1",
+    "@slack/web-api": "^6.12.0",
+    "dotenv": "^16.3.1",
+    "octokit": "^4.0.2",
+    "playwright": "^1.44.0",
+    "pino": "^8.17.2",
+    "prompt-sync": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "@types/prompt-sync": "^4.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "bugs": {
+    "url": "https://github.com/ivash1228/gym-tracker-agent-service/issues"
+  },
+  "homepage": "https://github.com/ivash1228/gym-tracker-agent-service#readme"
+}
